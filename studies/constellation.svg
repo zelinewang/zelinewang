@@ -203,7 +203,7 @@
 
   <!-- ═══════ § 03 — DISCOVERY LOG (real GitHub stats) ═══════ -->
   <text x="40" y="1312" fill="#7a8694" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.28em">DISCOVERY &#160;LOG &#160;·&#160; FIELD &#160;OF &#160;VIEW &#160;03</text>
-  <text x="1160" y="1312" fill="#7a8694" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.18em">DATA &#160;2026-12-15</text>
+  <text x="1160" y="1312" fill="#7a8694" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.18em">DATA &#160;2026-12-16</text>
 
   <text x="40" y="1356" fill="#fdfaf2" font-family="-apple-system, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.01em">Catalogue of recent observations</text>
   <text x="40" y="1382" fill="#a0aab6" font-family="-apple-system, sans-serif" font-size="13">Tenure, breadth, cadence — measured at the eyepiece, not invented.</text>
@@ -266,7 +266,7 @@
     <text x="190" y="128" fill="#fdfaf2" font-family="ui-monospace, monospace" font-size="13">0</text>
   </g>
 
-  <text x="40" y="1738" fill="#7a8694" font-family="ui-monospace, monospace" font-size="11">last transit: 2026-12-15 · cadence over count.</text>
+  <text x="40" y="1738" fill="#7a8694" font-family="ui-monospace, monospace" font-size="11">last transit: 2026-12-16 · cadence over count.</text>
   <line x1="40" y1="1768" x2="1160" y2="1768" stroke="#2a3340" stroke-width="0.5"/>
 
   <!-- ═══════ § 04 — SPECTRAL ANALYSIS ═══════ -->
